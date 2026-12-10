@@ -54,5 +54,5 @@ Images
 The hero skyline image, Moor Wealth logo, and sponsor logos were retrieved from
 the live Moor Wealth site and are used here for this static reconstruction. The
 three networking photographs are representative Pexels images (photo IDs
-7841489, 7841510, and 7841482) showing Black men in suit and corporate
-wear; they are not a record of the 2027 conference.
+6757964, 6757965, and 9301507) showing middle-aged and mature Black men in
+suit and corporate wear; they are not a record of the 2027 conference.
