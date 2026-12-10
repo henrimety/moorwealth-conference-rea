@@ -1861,7 +1861,7 @@ input {
 }
 
 .networking-card:nth-child(1) img {
-  aspect-ratio: 9 / 16;
+  aspect-ratio: 16 / 9;
 }
 
 .networking-card:nth-child(3) img {
@@ -1908,6 +1908,14 @@ input {
   .networking-card:nth-child(2) img {
     aspect-ratio: 2 / 1;
   }
+
+  .networking-card:nth-child(1) img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .networking-card:nth-child(3) img {
+    aspect-ratio: 3 / 2;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1917,6 +1925,14 @@ input {
 
   .networking-card:nth-child(2) img {
     aspect-ratio: 2 / 1;
+  }
+
+  .networking-card:nth-child(1) img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .networking-card:nth-child(3) img {
+    aspect-ratio: 3 / 2;
   }
 
   .networking-card figcaption {
