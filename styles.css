@@ -320,6 +320,16 @@ input {
   margin-top: 1.15rem;
 }
 
+.venue-note {
+  margin: 28px 0 0;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.venue-label {
+  color: var(--blue);
+}
+
 .sponsors {
   background: var(--warm);
   border-top: 1px solid var(--line);
