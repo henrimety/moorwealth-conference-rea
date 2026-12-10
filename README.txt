@@ -7,10 +7,10 @@ Files
 -----
 index.html       Page structure and content.
 register.html    Registration page with the published tiers and a live booking link.
-member-area.html Sign-in / log-in entry point with a static prototype.
+member-area.html Expanded member-area page with sign-in/log-in tabs, event details, and a prototype status check.
 sponsorship.html Sponsorship packages and package PDF link.
 styles.css       Layout and visual styling.
-script.js        Mobile menu, countdown, sponsor filters, tier selection, auth tabs, and the chat assistant.
+script.js        Mobile menu, countdown, sponsor filters, tier selection, auth tabs, member status check, and the chat assistant.
 assets/          Hero image, Moor Wealth logo, and 2026 sponsor logos retrieved
                  from the live event page.
 
@@ -44,9 +44,10 @@ Interactions
 ------------
 The home page includes a countdown to January 15, 2027, sponsor location filters,
 and an accessible FAQ. The registration page lets visitors select a tier. The
-member-area page switches between sign-up and log-in prototypes. The sponsorship
-page highlights the selected package. Prototype actions stay local; live booking
-and purchases remain on Moor Wealth's secure site.
+member-area page switches between sign-up and log-in prototypes, shows 2027 event
+details, and includes a prototype status check. The sponsorship page highlights
+the selected package. Prototype actions stay local; live booking and purchases
+remain on Moor Wealth's secure site.
 
 Images
 ------

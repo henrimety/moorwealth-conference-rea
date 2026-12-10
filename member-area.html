@@ -44,48 +44,122 @@
         <h1>Member Area</h1>
         <p class="hero-dates">Friday, January 15 &ndash; Saturday, January 16, 2027</p>
         <p class="venue-note">2027 venue: not announced yet.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#access">Sign in or create an account</a>
+          <a class="button button-outline-light" href="register.html">Review registration</a>
+        </div>
       </div>
     </section>
 
     <section class="register-main" id="member-area">
       <div class="wrap">
-        <div class="register-intro">
-          <p class="eyebrow">Access</p>
-          <h2>Sign in or create an account</h2>
-          <p>The member area is an entry point for the 2027 Moor Wealth Men's Conference. This is a static prototype; the live member area is handled by Moor Wealth's secure portal.</p>
-        </div>
-
-        <div class="register-form">
-          <h2>Choose a sign-in option</h2>
-          <p>The live sign-up and login are completed through Moor Wealth's secure portal. This page does not collect passwords or payment details.</p>
-
-          <div class="auth-tabs" role="tablist" aria-label="Sign-in option">
-            <button class="auth-tab" type="button" role="tab" id="signup-tab" aria-selected="true" aria-controls="signup-panel" tabindex="0">Sign up</button>
-            <button class="auth-tab" type="button" role="tab" id="login-tab" aria-selected="false" aria-controls="login-panel" tabindex="-1">Log in</button>
-          </div>
-
-          <div id="signup-panel" role="tabpanel" aria-labelledby="signup-tab">
-            <div class="auth-options">
-              <button class="button button-primary auth-option" type="button" data-prototype-message="Prototype: Google sign-up is not enabled on this page. The live member area is handled by Moor Wealth's secure portal.">Sign up with Google</button>
-              <button class="button button-outline auth-option" type="button" data-prototype-message="Prototype: Facebook sign-up is not enabled on this page. The live member area is handled by Moor Wealth's secure portal.">Sign up with Facebook</button>
-              <button class="button button-outline auth-option" type="button" data-prototype-message="Prototype: email sign-up is not enabled on this page. The live member area is handled by Moor Wealth's secure portal.">Sign up with email</button>
+        <div class="member-layout" id="access">
+          <div class="member-intro">
+            <p class="eyebrow">Access</p>
+            <h2>Sign in or create an account</h2>
+            <p>The member area is an entry point for the 2027 Moor Wealth Men's Conference. It is designed to help registered guests find event information, review registration details, and prepare for the live sign-in.</p>
+            <ul class="member-checklist">
+              <li>Secure sign-up and login are handled by Moor Wealth's live portal.</li>
+              <li>This prototype does not collect passwords, payment details, or account data.</li>
+              <li>Review registration or sponsorship before you sign in.</li>
+            </ul>
+            <div class="member-quick-links">
+              <a class="text-link" href="register.html">Review registration tiers</a>
+              <a class="text-link" href="sponsorship.html">See sponsorship options</a>
             </div>
           </div>
 
-          <div id="login-panel" role="tabpanel" aria-labelledby="login-tab" hidden>
-            <div class="auth-options">
-              <button class="button button-outline auth-option" type="button" data-prototype-message="Prototype: the live login is handled by Moor Wealth's secure portal.">Log In</button>
+          <div class="register-form member-auth">
+            <h2>Choose a sign-in option</h2>
+            <p>The live sign-up and login are completed through Moor Wealth's secure portal. This page does not collect passwords or payment details.</p>
+
+            <div class="auth-tabs" role="tablist" aria-label="Sign-in option">
+              <button class="auth-tab" type="button" role="tab" id="signup-tab" aria-selected="true" aria-controls="signup-panel" tabindex="0">Sign up</button>
+              <button class="auth-tab" type="button" role="tab" id="login-tab" aria-selected="false" aria-controls="login-panel" tabindex="-1">Log in</button>
+            </div>
+
+            <div id="signup-panel" role="tabpanel" aria-labelledby="signup-tab">
+              <div class="auth-options">
+                <button class="button button-primary auth-option" type="button" data-prototype-message="Prototype: Google sign-up is not enabled on this page. The live member area is handled by Moor Wealth's secure portal.">Sign up with Google</button>
+                <button class="button button-outline auth-option" type="button" data-prototype-message="Prototype: Facebook sign-up is not enabled on this page. The live member area is handled by Moor Wealth's secure portal.">Sign up with Facebook</button>
+                <button class="button button-outline auth-option" type="button" data-prototype-message="Prototype: email sign-up is not enabled on this page. The live member area is handled by Moor Wealth's secure portal.">Sign up with email</button>
+              </div>
+            </div>
+
+            <div id="login-panel" role="tabpanel" aria-labelledby="login-tab" hidden>
+              <div class="auth-options">
+                <button class="button button-outline auth-option" type="button" data-prototype-message="Prototype: the live login is handled by Moor Wealth's secure portal.">Log In</button>
+              </div>
+            </div>
+
+            <p class="form-message" id="prototype-message" role="status" hidden></p>
+            <p class="form-note">This page does not collect passwords or payment details. Use the live Moor Wealth portal for secure authentication.</p>
+          </div>
+        </div>
+
+        <div class="member-grid">
+          <article class="member-card">
+            <p class="member-card-label">Before the event</p>
+            <h3>Conference updates</h3>
+            <p>Watch for venue, agenda, and registration updates published by Moor Wealth.</p>
+          </article>
+          <article class="member-card">
+            <p class="member-card-label">Your registration</p>
+            <h3>Registration details</h3>
+            <p>Review the published tiers and booking dates, then complete the live booking.</p>
+            <a class="text-link" href="register.html">View registration</a>
+          </article>
+          <article class="member-card">
+            <p class="member-card-label">Partnerships</p>
+            <h3>Sponsorship information</h3>
+            <p>Review the Gold, Silver, and Bronze packages and the sponsorship PDF.</p>
+            <a class="text-link" href="sponsorship.html">View sponsorship</a>
+          </article>
+        </div>
+
+        <section class="member-glance" aria-labelledby="glance-heading">
+          <p class="eyebrow">2027 at a glance</p>
+          <h2 id="glance-heading">What to know before you sign in</h2>
+          <div class="glance-grid">
+            <div class="glance-item">
+              <span class="glance-label">Dates</span>
+              <strong>January 15–16, 2027</strong>
+              <span>Friday and Saturday</span>
+            </div>
+            <div class="glance-item">
+              <span class="glance-label">Venue</span>
+              <strong>Not announced</strong>
+              <span>The 2027 location will be published by Moor Wealth.</span>
+            </div>
+            <div class="glance-item">
+              <span class="glance-label">Audience</span>
+              <strong>Men</strong>
+              <span>Designed for men building their financial foundation.</span>
+            </div>
+            <div class="glance-item">
+              <span class="glance-label">Format</span>
+              <strong>Seminars and case studies</strong>
+              <span>Small-group case studies, networking, and practical tools.</span>
             </div>
           </div>
+        </section>
 
-          <p class="form-message" id="prototype-message" role="status" hidden></p>
-          <p class="form-note">This page does not collect passwords or payment details. Use the live Moor Wealth portal for secure authentication.</p>
-        </div>
+        <section class="member-status" aria-labelledby="status-heading">
+          <div>
+            <p class="eyebrow">Prototype status</p>
+            <h2 id="status-heading">Check what this page can do</h2>
+            <p>This preview has no account backend. The check confirms that the member-area prototype is ready and that live authentication remains on the Moor Wealth portal.</p>
+          </div>
+          <div class="member-status-actions">
+            <button class="button button-primary" id="status-check" type="button">Check prototype status</button>
+            <p class="status-result" id="status-result" role="status" hidden></p>
+          </div>
+        </section>
 
         <section class="register-next">
           <h2>Next steps</h2>
           <ul>
-            <li><a href="register.html">View the registration tiers and the prototype registration form</a>.</li>
+            <li><a href="register.html">Review the registration tiers and booking dates</a>.</li>
             <li><a href="sponsorship.html">Review the sponsorship opportunities and package PDF</a>.</li>
             <li>Use the live Moor Wealth portal for secure member-area access.</li>
           </ul>

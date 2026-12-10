@@ -156,6 +156,17 @@
     });
   }
 
+  const statusButton = document.getElementById("status-check");
+  const statusResult = document.getElementById("status-result");
+  if (statusButton && statusResult) {
+    statusButton.addEventListener("click", () => {
+      statusResult.hidden = false;
+      statusResult.textContent = "Prototype ready: this member-area preview is connected, but no account is associated with this browser. Use the live Moor Wealth portal for secure sign-in.";
+      statusButton.textContent = "Status checked";
+      statusButton.disabled = true;
+    });
+  }
+
   const launcher = document.getElementById("chat-launcher");
   const panel = document.getElementById("chat-panel");
   const closeBtn = document.getElementById("chat-close");
@@ -217,6 +228,10 @@
 
     if (/(2026[^.]{0,120}(sponsor|seminar)|(sponsor|seminar)[^.]{0,120}2026)/.test(q)) {
       return "The 2026 seminar sponsors are TDIP (Lagrange, GA), GG Granville Enterprises (Columbus, GA), McConnell Jones (Texas / Georgia / North Carolina / Washington DC), Davenport Worldwide (Atlanta, GA), Intelus (Birmingham, AL), State Farm (Columbus, GA), Supreme Service Co (Columbus, GA), River City Sports & Spine (Columbus, GA), Midtown Surgery (Columbus, GA), and National (Columbus, GA).";
+    }
+
+    if (/(member area|member portal|sign in|log in|account)/.test(q)) {
+      return "The member area is an entry point for the 2027 conference. This prototype shows sign-up and log-in options; secure authentication and any account data remain with Moor Wealth's live portal.";
     }
 
     if (/(who|for whom|audience|attend|participants?)/.test(q)) {
