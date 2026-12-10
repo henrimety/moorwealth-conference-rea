@@ -32,6 +32,130 @@
     });
   }
 
+  const authTabs = document.querySelectorAll(".auth-tab");
+  if (authTabs.length) {
+    authTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        authTabs.forEach((other) => {
+          const selected = other === tab;
+          other.setAttribute("aria-selected", String(selected));
+          other.tabIndex = selected ? 0 : -1;
+        });
+        document.querySelectorAll('[role="tabpanel"]').forEach((panel) => {
+          panel.hidden = panel.id !== tab.getAttribute("aria-controls");
+        });
+      });
+    });
+  }
+
+  const countdown = document.getElementById("countdown");
+  if (countdown) {
+    const target = new Date("2027-01-15T00:00:00");
+    const days = document.getElementById("cd-days");
+    const hours = document.getElementById("cd-hours");
+    const minutes = document.getElementById("cd-minutes");
+    const seconds = document.getElementById("cd-seconds");
+    const pad = (value) => String(value).padStart(2, "0");
+
+    const updateCountdown = () => {
+      const diff = target.getTime() - Date.now();
+      if (diff <= 0) {
+        if (days) days.textContent = "00";
+        if (hours) hours.textContent = "00";
+        if (minutes) minutes.textContent = "00";
+        if (seconds) seconds.textContent = "00";
+        return;
+      }
+
+      const totalSeconds = Math.floor(diff / 1000);
+      if (days) days.textContent = String(Math.floor(totalSeconds / 86400)).padStart(3, "0");
+      if (hours) hours.textContent = pad(Math.floor((totalSeconds % 86400) / 3600));
+      if (minutes) minutes.textContent = pad(Math.floor((totalSeconds % 3600) / 60));
+      if (seconds) seconds.textContent = pad(totalSeconds % 60);
+    };
+
+    updateCountdown();
+    window.setInterval(updateCountdown, 1000);
+  }
+
+  const filterButtons = document.querySelectorAll(".filter-button");
+  const sponsorCards = document.querySelectorAll(".sponsor-card");
+  const filterStatus = document.getElementById("filter-status");
+  if (filterButtons.length && sponsorCards.length) {
+    const applyFilter = (filter) => {
+      let visible = 0;
+      sponsorCards.forEach((card) => {
+        const locations = (card.dataset.location || "").split(/\s+/);
+        const show = filter === "all" || locations.includes(filter);
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+
+      if (filterStatus) {
+        filterStatus.textContent = filter === "all"
+          ? `Showing all ${sponsorCards.length} 2026 seminar sponsors.`
+          : `Showing ${visible} 2026 seminar sponsor${visible === 1 ? "" : "s"}.`;
+      }
+    };
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        filterButtons.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+        applyFilter(button.dataset.filter || "all");
+      });
+    });
+
+    applyFilter("all");
+  }
+
+  const tierCards = document.querySelectorAll(".price-card[data-tier]");
+  const tierSummary = document.getElementById("tier-summary");
+  if (tierCards.length) {
+    const selectTier = (card) => {
+      tierCards.forEach((other) => {
+        const selected = other === card;
+        other.classList.toggle("is-selected", selected);
+        other.setAttribute("aria-pressed", String(selected));
+      });
+      if (tierSummary) {
+        tierSummary.textContent = `Selected tier: ${card.dataset.tier}. The live booking page handles registration.`;
+      }
+    };
+
+    tierCards.forEach((card) => {
+      card.addEventListener("click", () => selectTier(card));
+      card.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          selectTier(card);
+        }
+      });
+    });
+  }
+
+  const buyButtons = document.querySelectorAll(".buy-button[data-tier]");
+  const sponsorshipSummary = document.getElementById("sponsorship-summary");
+  if (buyButtons.length) {
+    buyButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const card = button.closest(".price-card");
+        buyButtons.forEach((other) => {
+          const selected = other === button;
+          other.classList.toggle("is-selected", selected);
+          other.setAttribute("aria-pressed", String(selected));
+        });
+        if (card) {
+          document.querySelectorAll(".price-card").forEach((otherCard) => {
+            otherCard.classList.toggle("is-selected", otherCard === card);
+          });
+        }
+        if (sponsorshipSummary) {
+          sponsorshipSummary.textContent = `Selected: ${button.dataset.tier}. The live purchase is handled by Moor Wealth's secure checkout.`;
+        }
+      });
+    });
+  }
+
   const launcher = document.getElementById("chat-launcher");
   const panel = document.getElementById("chat-panel");
   const closeBtn = document.getElementById("chat-close");
@@ -108,7 +232,11 @@
     }
 
     if (/(register|registration|ticket|tickets)/.test(q)) {
-      return "Registration is handled on the event's secure booking page. Use the Register button or the registration form on this page to open it.";
+      return "Registration is handled on the event's secure booking page. Use the Register button or the link on the registration page to open it.";
+    }
+
+    if (/(gold|silver|bronze|tier|tiers|package|\$6,000|\$4,000|\$2,500|sponsorship level|sponsorship package)/.test(q)) {
+      return "Gold is $6,000, Silver is $4,000, and Bronze is $2,500, each valid for 12 months. The live purchase is handled by Moor Wealth's secure checkout; the package PDF has the full details.";
     }
 
     if (/(sponsor|sponsorship|partner|partnership)/.test(q)) {
@@ -219,28 +347,6 @@
       setNav(false);
     }
   });
-
-  const registrationForm = document.getElementById("registration-form");
-  if (registrationForm) {
-    const formMessage = document.getElementById("form-message");
-    const liveActions = document.getElementById("live-booking-actions");
-
-    registrationForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      if (!registrationForm.checkValidity()) {
-        registrationForm.reportValidity();
-        return;
-      }
-
-      const tier = document.getElementById("reg-tier")?.value || "your selected tier";
-      if (formMessage) {
-        formMessage.textContent =
-          `Thank you. This is a prototype; your details were not sent. You selected ${tier}. To complete the live booking, open the live booking page below.`;
-        formMessage.hidden = false;
-      }
-      if (liveActions) liveActions.hidden = false;
-    });
-  }
 
   addMessage(GREETING, false);
 })();

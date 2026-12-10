@@ -30,9 +30,9 @@
 
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="#register">Register</a>
-        <a href="https://www.moorwealthconference.com/profile/my/profile">Member Area</a>
-        <a href="https://www.moorwealthconference.com/pricing-plans/list">Sponsorship Opportunities</a>
+        <a href="#register" aria-current="page">Register</a>
+        <a href="member-area.html">Member Area</a>
+        <a href="sponsorship.html">Sponsorship Opportunities</a>
       </nav>
     </div>
   </header>
@@ -56,81 +56,38 @@
         </div>
 
         <div class="pricing-grid">
-          <article class="price-card">
+          <article class="price-card" data-tier="Early Bird — $750" tabindex="0" role="button" aria-pressed="false">
             <p class="tier-label">Early Bird</p>
             <p class="amount">$750</p>
-            <p class="dates">October 1&ndash;31, 2026</p>
+            <p class="dates">October 1–31, 2026</p>
             <p class="description">The earliest published tier.</p>
           </article>
-          <article class="price-card featured">
+          <article class="price-card featured" data-tier="Regular — $875" tabindex="0" role="button" aria-pressed="false">
             <p class="tier-label">Regular</p>
             <p class="amount">$875</p>
-            <p class="dates">November 1&ndash;December 15, 2026</p>
+            <p class="dates">November 1–December 15, 2026</p>
             <p class="description">The tier in effect for bookings dated in this window.</p>
           </article>
-          <article class="price-card">
+          <article class="price-card" data-tier="Late — $990" tabindex="0" role="button" aria-pressed="false">
             <p class="tier-label">Late</p>
             <p class="amount">$990</p>
-            <p class="dates">December 16, 2026&ndash;January 8, 2027</p>
+            <p class="dates">December 16, 2026–January 8, 2027</p>
             <p class="description">The final published tier.</p>
           </article>
         </div>
+        <p class="tier-summary" id="tier-summary" aria-live="polite">Select a tier to highlight it. The live booking page handles registration.</p>
 
         <div class="register-form">
-          <h2>Registration details</h2>
-          <p>This is a static prototype. Submit the details below to see the confirmation; the live booking is completed through Moor Wealth's secure checkout.</p>
-
-          <form id="registration-form">
-            <div class="form-grid">
-              <div class="field">
-                <label for="reg-name">Full name</label>
-                <input id="reg-name" name="name" autocomplete="name" required>
-              </div>
-              <div class="field">
-                <label for="reg-email">Email</label>
-                <input id="reg-email" name="email" type="email" autocomplete="email" required>
-              </div>
-              <div class="field">
-                <label for="reg-phone">Phone <span class="optional">(optional)</span></label>
-                <input id="reg-phone" name="phone" type="tel" autocomplete="tel">
-              </div>
-              <div class="field">
-                <label for="reg-tier">Registration tier</label>
-                <select id="reg-tier" name="tier">
-                  <option>Early Bird &mdash; $750</option>
-                  <option>Regular &mdash; $875</option>
-                  <option>Late &mdash; $990</option>
-                </select>
-              </div>
-              <div class="field full">
-                <label for="reg-notes">Anything we should know? <span class="optional">(optional)</span></label>
-                <textarea id="reg-notes" name="notes" rows="3"></textarea>
-              </div>
-            </div>
-
-            <label class="checkbox">
-              <input type="checkbox" id="reg-agree" required>
-              <span>I understand that the live booking is completed through Moor Wealth's secure checkout.</span>
-            </label>
-
-            <div class="form-actions">
-              <button class="button button-primary" type="submit">Submit registration details</button>
-              <a class="button button-outline" href="https://www.moorwealthconference.com/service-page/moor-wealth-men-s-conference-2027">Open the live booking page</a>
-            </div>
-
-            <p class="form-note">Your details are not sent from this page. This prototype demonstrates the registration flow; the live booking is completed through Moor Wealth's secure checkout.</p>
-            <p class="form-message" id="form-message" role="status" hidden></p>
-          </form>
-
-          <div class="form-actions" id="live-booking-actions" hidden>
-            <a class="button button-primary" href="https://www.moorwealthconference.com/service-page/moor-wealth-men-s-conference-2027">Open the live booking page</a>
-          </div>
+          <h2>Complete your registration</h2>
+          <p>The live booking is completed through Moor Wealth's secure checkout. Choose the tier that applies to your booking date, then open the live booking page.</p>
+          <a class="button button-primary" href="https://www.moorwealthconference.com/service-page/moor-wealth-men-s-conference-2027">Open the live booking page</a>
+          <p class="form-note">This is a static prototype. The live booking is completed through Moor Wealth's secure checkout.</p>
         </div>
 
         <section class="register-next">
           <h2>What happens next</h2>
           <ul>
-            <li>Review the tier and date shown on your confirmation.</li>
+            <li>Choose the tier that applies to your booking date.</li>
             <li>Complete the live booking and payment through Moor Wealth's secure checkout.</li>
             <li>Keep the confirmation for the January 15&ndash;16, 2027 event.</li>
           </ul>
@@ -143,6 +100,12 @@
     <div class="wrap footer-inner">
       <p>&copy; 2023 by MOOR WEALTH</p>
       <p class="footer-note">A static reconstruction built with REA. Registration and sponsorship links open the live Moor Wealth site.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="member-area.html">Member Area</a>
+        <a href="sponsorship.html">Sponsorship Opportunities</a>
+      </nav>
     </div>
   </footer>
 

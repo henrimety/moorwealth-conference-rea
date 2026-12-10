@@ -31,7 +31,7 @@ State Farm (Columbus, GA), Supreme Service Co (Columbus, GA), River City Sports
 The 2027 venue has not been announced. The site says so rather than inventing one.
 
 The Register link opens register.html, which shows the published Early Bird,
-Regular, and Late tiers and includes a prototype registration form. The live
+Regular, and Late tiers and a single link to the live booking page. The live
 booking is completed through Moor Wealth's secure checkout.
 
 The chat assistant runs entirely in the browser; its answers are in the getReply

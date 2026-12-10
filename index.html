@@ -31,8 +31,8 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="https://www.moorwealthconference.com/">Home</a>
         <a href="register.html">Register</a>
-        <a href="https://www.moorwealthconference.com/profile/my/profile">Member Area</a>
-        <a href="https://www.moorwealthconference.com/pricing-plans/list">Sponsorship Opportunities</a>
+        <a href="member-area.html">Member Area</a>
+        <a href="sponsorship.html">Sponsorship Opportunities</a>
       </nav>
     </div>
   </header>
@@ -47,7 +47,13 @@
         <p class="hero-dates">Friday, January 15, 2027 &ndash; Saturday, January 16, 2027</p>
         <div class="hero-actions">
           <a class="button button-primary" href="register.html">Register</a>
-          <a class="button button-outline-light" href="https://www.moorwealthconference.com/pricing-plans/list">2027 Sponsorship Opportunities</a>
+          <a class="button button-outline-light" href="sponsorship.html">2027 Sponsorship Opportunities</a>
+        </div>
+        <div class="countdown" id="countdown" role="timer" aria-label="Time until the 2027 conference">
+          <div class="countdown-unit"><span id="cd-days">000</span><small>Days</small></div>
+          <div class="countdown-unit"><span id="cd-hours">00</span><small>Hours</small></div>
+          <div class="countdown-unit"><span id="cd-minutes">00</span><small>Minutes</small></div>
+          <div class="countdown-unit"><span id="cd-seconds">00</span><small>Seconds</small></div>
         </div>
       </div>
     </section>
@@ -64,53 +70,116 @@
       </div>
     </section>
 
+    <section class="section start-here" id="start" aria-labelledby="start-heading">
+      <div class="wrap">
+        <p class="eyebrow">Start here</p>
+        <h2 id="start-heading">Choose what you need</h2>
+        <div class="start-grid">
+          <article class="start-card">
+            <p class="start-label">Registration</p>
+            <h3>Register for 2027</h3>
+            <p>Review the Early Bird, Regular, and Late tiers, then open the live booking page.</p>
+            <a class="text-link" href="register.html">Go to registration</a>
+          </article>
+          <article class="start-card">
+            <p class="start-label">Member Area</p>
+            <h3>Sign in or create an account</h3>
+            <p>An entry point for the 2027 conference. The live member area is handled by Moor Wealth's secure portal.</p>
+            <a class="text-link" href="member-area.html">Go to the member area</a>
+          </article>
+          <article class="start-card">
+            <p class="start-label">Sponsorship</p>
+            <h3>Partner with the conference</h3>
+            <p>Review the Gold, Silver, and Bronze packages and the sponsorship PDF.</p>
+            <a class="text-link" href="sponsorship.html">See sponsorship options</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section sponsors" id="sponsors" aria-labelledby="sponsors-heading">
       <div class="wrap">
         <p class="eyebrow">2026</p>
         <h2 id="sponsors-heading">Moor Wealth Seminar Sponsors</h2>
-        <div class="sponsor-grid">
-          <article class="sponsor-card">
+        <div class="sponsor-filters" role="group" aria-label="Filter sponsors by location">
+          <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-button" data-filter="ga" aria-pressed="false">Georgia</button>
+          <button type="button" class="filter-button" data-filter="multi" aria-pressed="false">Multi-state</button>
+          <button type="button" class="filter-button" data-filter="al" aria-pressed="false">Alabama</button>
+        </div>
+        <div class="sponsor-grid" id="sponsor-grid">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/original-tdip.jpg" alt="TDIP">
             <h3>Lagrange, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/sponsor-granville.png" alt="GG Granville Enterprises">
             <h3>Columbus, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="multi">
             <img src="assets/sponsor-mcconnell-jones.png" alt="McConnell Jones">
             <h3>Texas / Georgia / North Carolina / Washington DC</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/original-davenport.png" alt="Davenport Worldwide">
             <h3>Atlanta, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="al">
             <img src="assets/original-intelis.jpg" alt="Intelus">
             <h3>Birmingham, AL</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/original-state-farm.png" alt="State Farm">
             <h3>Columbus, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/sponsor-supreme-service.jpg" alt="Supreme Service Co">
             <h3>Columbus, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/original-river-city.png" alt="River City Sports &amp; Spine">
             <h3>Columbus, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/sponsor-midtown-surgery.png" alt="Midtown Surgery">
             <h3>Columbus, GA</h3>
           </article>
-          <article class="sponsor-card">
+          <article class="sponsor-card" data-location="ga">
             <img src="assets/original-national.png" alt="National">
             <h3>Columbus, GA</h3>
           </article>
         </div>
+        <p class="filter-status" id="filter-status" aria-live="polite">Showing all 10 2026 seminar sponsors.</p>
         <p class="fine">2026 seminar sponsors as listed on the main event page.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>When is the 2027 conference?</summary>
+            <p>Friday, January 15 through Saturday, January 16, 2027.</p>
+          </details>
+          <details>
+            <summary>Where is the 2027 conference?</summary>
+            <p>The 2027 venue has not been announced yet.</p>
+          </details>
+          <details>
+            <summary>Who is the conference for?</summary>
+            <p>It is designed for men who want to strengthen their financial foundation, including the employed, entrepreneur, investor, business owner, heir, and student.</p>
+          </details>
+          <details>
+            <summary>How do I register?</summary>
+            <p>Open the registration page to review the Early Bird, Regular, and Late tiers, then use the link to the live booking page.</p>
+          </details>
+          <details>
+            <summary>What are the sponsorship levels?</summary>
+            <p>Gold is $6,000, Silver is $4,000, and Bronze is $2,500, each valid for 12 months. The sponsorship page includes the package PDF and next steps.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>
@@ -119,6 +188,12 @@
     <div class="wrap footer-inner">
       <p>&copy; 2023 by MOOR WEALTH</p>
       <p class="footer-note">A static reconstruction built with REA. Registration and sponsorship links open the live Moor Wealth site.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="member-area.html">Member Area</a>
+        <a href="sponsorship.html">Sponsorship Opportunities</a>
+      </nav>
     </div>
   </footer>
 
