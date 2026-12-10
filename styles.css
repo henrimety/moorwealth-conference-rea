@@ -1868,6 +1868,10 @@ input {
   aspect-ratio: 3 / 2;
 }
 
+.networking-card:nth-child(2) img {
+  aspect-ratio: 3 / 2;
+}
+
 .networking-card figcaption {
   padding: 16px 18px 18px;
   color: var(--ink-soft);
