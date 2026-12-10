@@ -21,9 +21,12 @@ Then visit http://localhost:8000/
 Content
 -------
 The reconstruction keeps the live site's 2027 dates, the two about paragraphs,
-and the 2026 seminar sponsors: TDIP (Lagrange, GA), Davenport Worldwide
-(Atlanta, GA), Intelus (Birmingham, AL), State Farm (Columbus, GA), River City
-Sports & Spine (Columbus, GA), and National (Columbus, GA).
+and all 10 2026 seminar sponsor entries: TDIP (Lagrange, GA), GG Granville
+Enterprises (Columbus, GA), McConnell Jones (Texas / Georgia / North Carolina /
+Washington DC), Davenport Worldwide (Atlanta, GA), Intelus (Birmingham, AL),
+State Farm (Columbus, GA), Supreme Service Co (Columbus, GA), River City Sports
+& Spine (Columbus, GA), Midtown Surgery (Columbus, GA), and National
+(Columbus, GA).
 
 The 2027 venue has not been announced. The site says so rather than inventing one.
 

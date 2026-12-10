@@ -92,7 +92,7 @@
     }
 
     if (/(2026[^.]{0,120}(sponsor|seminar)|(sponsor|seminar)[^.]{0,120}2026)/.test(q)) {
-      return "The 2026 seminar sponsors are TDIP (Lagrange, GA), Davenport Worldwide (Atlanta, GA), Intelus (Birmingham, AL), State Farm (Columbus, GA), River City Sports & Spine (Columbus, GA), and National (Columbus, GA).";
+      return "The 2026 seminar sponsors are TDIP (Lagrange, GA), GG Granville Enterprises (Columbus, GA), McConnell Jones (Texas / Georgia / North Carolina / Washington DC), Davenport Worldwide (Atlanta, GA), Intelus (Birmingham, AL), State Farm (Columbus, GA), Supreme Service Co (Columbus, GA), River City Sports & Spine (Columbus, GA), Midtown Surgery (Columbus, GA), and National (Columbus, GA).";
     }
 
     if (/(who|for whom|audience|attend|participants?)/.test(q)) {
@@ -112,7 +112,7 @@
     }
 
     if (/(sponsor|sponsorship|partner|partnership)/.test(q)) {
-      return "The 2026 seminar sponsors are TDIP, Davenport Worldwide, Intelus, State Farm, River City Sports & Spine, and National. Sponsorship opportunities are listed on the sponsorship page.";
+      return "The 2026 seminar sponsors are TDIP, GG Granville Enterprises, McConnell Jones, Davenport Worldwide, Intelus, State Farm, Supreme Service Co, River City Sports & Spine, Midtown Surgery, and National. Sponsorship opportunities are listed on the sponsorship page.";
     }
 
     if (/(date|when|january|15|16|2027)/.test(q)) {
