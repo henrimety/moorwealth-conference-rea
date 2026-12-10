@@ -6,9 +6,11 @@ Live: https://henrimety.github.io/moorwealth-conference-rea/
 Files
 -----
 index.html       Page structure and content.
-register.html    Registration page with the published tiers and a prototype form.
+register.html    Registration page with the published tiers and a live booking link.
+member-area.html Sign-in / log-in entry point with a static prototype.
+sponsorship.html Sponsorship packages and package PDF link.
 styles.css       Layout and visual styling.
-script.js        Mobile menu and the chat assistant.
+script.js        Mobile menu, countdown, sponsor filters, tier selection, auth tabs, and the chat assistant.
 assets/          Hero image, Moor Wealth logo, and 2026 sponsor logos retrieved
                  from the live event page.
 
@@ -37,6 +39,14 @@ booking is completed through Moor Wealth's secure checkout.
 The chat assistant runs entirely in the browser; its answers are in the getReply
 function in script.js. It covers dates, pricing, audience, format, registration,
 sponsorship, and the 2026 sponsors.
+
+Interactions
+------------
+The home page includes a countdown to January 15, 2027, sponsor location filters,
+and an accessible FAQ. The registration page lets visitors select a tier. The
+member-area page switches between sign-up and log-in prototypes. The sponsorship
+page highlights the selected package. Prototype actions stay local; live booking
+and purchases remain on Moor Wealth's secure site.
 
 Images
 ------
