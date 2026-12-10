@@ -6,6 +6,7 @@ Live: https://henrimety.github.io/moorwealth-conference-rea/
 Files
 -----
 index.html       Page structure and content.
+register.html    Registration page with the published tiers and a prototype form.
 styles.css       Layout and visual styling.
 script.js        Mobile menu and the chat assistant.
 assets/          Hero image, Moor Wealth logo, and 2026 sponsor logos retrieved
@@ -26,8 +27,12 @@ Sports & Spine (Columbus, GA), and National (Columbus, GA).
 
 The 2027 venue has not been announced. The site says so rather than inventing one.
 
+The Register link opens register.html, which shows the published Early Bird,
+Regular, and Late tiers and includes a prototype registration form. The live
+booking is completed through Moor Wealth's secure checkout.
+
 The chat assistant runs entirely in the browser; its answers are in the getReply
-function in script.js. It covers dates, audience, format, registration,
+function in script.js. It covers dates, pricing, audience, format, registration,
 sponsorship, and the 2026 sponsors.
 
 Images

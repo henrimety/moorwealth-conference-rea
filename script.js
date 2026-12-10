@@ -44,7 +44,7 @@
   if (!launcher || !panel || !form || !input || !log) return;
 
   const GREETING =
-    "Hello. I am the Moor Wealth assistant. Ask me about the 2027 dates, who the conference is for, what to expect, or registration.";
+    "Hello. I am the Moor Wealth assistant. Ask me about the 2027 dates, pricing, who the conference is for, what to expect, or registration.";
 
   let busy = false;
 
@@ -103,8 +103,12 @@
       return "Expect seminars, real-life small-group case studies, networking, and practical tools. A full agenda will be published as it is finalized.";
     }
 
-    if (/(register|registration|ticket|tickets|price|cost|pricing|fee)/.test(q)) {
-      return "Registration is handled on the event's secure booking page. Use the Register button in the header or the hero to open it.";
+    if (/(early bird|regular|late tier|\$|price|cost|fee|pricing|tier|tiers|how much|amount)/.test(q)) {
+      return "Early Bird is $750 through October 31, 2026; Regular is $875 through December 15, 2026; Late is $990 from December 16, 2026 through January 8, 2027. The live booking page sets the tier available on your booking date.";
+    }
+
+    if (/(register|registration|ticket|tickets)/.test(q)) {
+      return "Registration is handled on the event's secure booking page. Use the Register button or the registration form on this page to open it.";
     }
 
     if (/(sponsor|sponsorship|partner|partnership)/.test(q)) {
@@ -215,6 +219,28 @@
       setNav(false);
     }
   });
+
+  const registrationForm = document.getElementById("registration-form");
+  if (registrationForm) {
+    const formMessage = document.getElementById("form-message");
+    const liveActions = document.getElementById("live-booking-actions");
+
+    registrationForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!registrationForm.checkValidity()) {
+        registrationForm.reportValidity();
+        return;
+      }
+
+      const tier = document.getElementById("reg-tier")?.value || "your selected tier";
+      if (formMessage) {
+        formMessage.textContent =
+          `Thank you. This is a prototype; your details were not sent. You selected ${tier}. To complete the live booking, open the live booking page below.`;
+        formMessage.hidden = false;
+      }
+      if (liveActions) liveActions.hidden = false;
+    });
+  }
 
   addMessage(GREETING, false);
 })();
