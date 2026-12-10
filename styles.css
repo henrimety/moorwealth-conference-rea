@@ -7,6 +7,8 @@
   --blue-dark: #002a40;
   --gold: #c6a664;
   --gold-soft: #d9b978;
+  --silver: #c9ced3;
+  --bronze: #b87333;
   --line: #e3ddd2;
   --warm: #f5f2ec;
   --font-body: Inter, "Avenir Next", "Segoe UI", system-ui, sans-serif;
@@ -711,6 +713,21 @@ input {
   border-color: var(--blue);
   background: var(--paper);
   box-shadow: 0 14px 34px rgba(0, 59, 92, 0.08);
+}
+
+.price-card.gold {
+  border-color: #b09356;
+  background: var(--gold);
+}
+
+.price-card.silver {
+  border-color: #aeb5b9;
+  background: var(--silver);
+}
+
+.price-card.bronze {
+  border-color: #96602a;
+  background: var(--bronze);
 }
 
 .tier-label {
