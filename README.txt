@@ -1,6 +1,8 @@
 MOOR WEALTH MEN'S CONFERENCE 2027 — REA RECONSTRUCTION
 =======================================================
 
+Live: https://henrimety.github.io/moorwealth-conference-rea/
+
 Files
 -----
 index.html       Page structure and content.
