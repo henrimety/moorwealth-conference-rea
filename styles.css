@@ -1877,12 +1877,8 @@ input {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
-}
-
-.networking-card:nth-child(3) img {
-  aspect-ratio: 3 / 4;
 }
 
 .networking-card figcaption {
@@ -1896,6 +1892,13 @@ input {
   color: var(--ink);
 }
 
+.networking-card figcaption p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
 .fine {
   margin: 18px 0 0;
   color: var(--muted);
@@ -1907,24 +1910,14 @@ input {
     grid-template-columns: 1fr;
   }
 
-  .networking-card:nth-child(1) img,
-  .networking-card:nth-child(2) img {
+  .networking-card img {
     aspect-ratio: 16 / 10;
-  }
-
-  .networking-card:nth-child(3) img {
-    aspect-ratio: 3 / 4;
   }
 }
 
 @media (max-width: 600px) {
-  .networking-card:nth-child(1) img,
-  .networking-card:nth-child(2) img {
+  .networking-card img {
     aspect-ratio: 4 / 3;
-  }
-
-  .networking-card:nth-child(3) img {
-    aspect-ratio: 3 / 4;
   }
 
   .networking-card figcaption {
