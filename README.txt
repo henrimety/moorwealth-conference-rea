@@ -11,8 +11,8 @@ member-area.html Expanded member-area page with sign-in/log-in tabs, event detai
 sponsorship.html Sponsorship packages and package PDF link.
 styles.css       Layout and visual styling.
 script.js        Mobile menu, countdown, sponsor filters, tier selection, auth tabs, member status check, and the chat assistant.
-assets/          Hero image, Moor Wealth logo, and 2026 sponsor logos retrieved
-                 from the live event page.
+assets/          Hero image, Moor Wealth logo, 2026 sponsor logos, and three
+                 representative networking photographs from Pexels.
 
 Viewing
 -------
@@ -52,4 +52,7 @@ remain on Moor Wealth's secure site.
 Images
 ------
 The hero skyline image, Moor Wealth logo, and sponsor logos were retrieved from
-the live Moor Wealth site and are used here for this static reconstruction.
+the live Moor Wealth site and are used here for this static reconstruction. The
+three networking photographs are representative Pexels images (photo IDs
+7841497, 8124369, and 9301507) showing Black men in suit and corporate wear;
+they are not a record of the 2027 conference.
