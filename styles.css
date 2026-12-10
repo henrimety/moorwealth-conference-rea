@@ -1860,6 +1860,14 @@ input {
   object-fit: cover;
 }
 
+.networking-card:nth-child(1) img {
+  aspect-ratio: 9 / 16;
+}
+
+.networking-card:nth-child(3) img {
+  aspect-ratio: 3 / 2;
+}
+
 .networking-card figcaption {
   padding: 16px 18px 18px;
   color: var(--ink-soft);
