@@ -1869,7 +1869,7 @@ input {
 }
 
 .networking-card:nth-child(2) img {
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 2 / 1;
 }
 
 .networking-card figcaption {
@@ -1904,11 +1904,19 @@ input {
   .networking-card img {
     aspect-ratio: 2 / 3;
   }
+
+  .networking-card:nth-child(2) img {
+    aspect-ratio: 2 / 1;
+  }
 }
 
 @media (max-width: 600px) {
   .networking-card img {
     aspect-ratio: 2 / 3;
+  }
+
+  .networking-card:nth-child(2) img {
+    aspect-ratio: 2 / 1;
   }
 
   .networking-card figcaption {
